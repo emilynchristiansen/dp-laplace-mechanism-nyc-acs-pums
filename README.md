@@ -33,5 +33,6 @@ The outputs at most of the epsilons looked very similar to the true output. Only
 - `error_table.png`: average relative error by tenure and ε, over 100 noisy draws
 - `dp_histogram_animation.html`: interactive animation of the bars as ε changes
 - `histogram_crossfade.gif`: animated crossfade between histograms
+- error_vs_epsilon.png: average relative error by ε, raw vs. clipped
 
 Noise draws use fixed random seeds, so results are reproducible.
