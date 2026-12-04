@@ -1,6 +1,6 @@
 ## What this is
 
-This project applies the Laplace mechanism, a differential privacy algorithm, to ACS PUMS data. I used 2024 1-year data from the 55 PUMAs (Public Use Microdata Areas) that make up New York City. PUMAs are geographic areas defined by the U.S. Census Bureau. The Census Bureau conducts the American Community Survey (ACS) annually, measuring more variables, more frequently, than in the 10-year census. They survey about 1% of individuals and households in a population, and use weighting to make estimates for the total individuals and households in that population.
+This project applies the Laplace mechanism, a differential privacy algorithm, to ACS PUMS data. I used 2024 1-year data from the 55 PUMAs (Public Use Microdata Areas) that make up New York City. PUMAs are geographic areas defined by the U.S. Census Bureau. The Census Bureau conducts the American Community Survey (ACS) annually, measuring more variables, more frequently, than in the 10-year census. The 1-year PUMS file contains records for about 1% of the population, and uses weighting to make estimates for the total individuals and households in that population.
 
 Among the variables measured is tenure, whether the people living in a housing unit own or rent it, recorded as: "Owned with mortgage or loan (include home equity loans)," "Owned free and clear," "Rented," and "Occupied without payment of rent." Tenure is measured at the household level, so the counts in this project are household counts.
 
